@@ -1,56 +1,74 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Hi, I'm Ikram" width="100%"/>
+<img src="./assets/banner.svg" alt="Ikram Dahhan, software engineering student at 1337 School" width="100%"/>
 
 <br/>
 
-<a href="https://github.com/IkramDnDev"><img src="https://img.shields.io/badge/-GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117&color=3b2a73" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/ikram-dahhan-a7240a2b3/"><img src="https://img.shields.io/badge/-LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=0d1117&color=3b2a73" alt="LinkedIn"/></a>
-<a href="mailto:your.ikram.dahhan7@google.com"><img src="https://img.shields.io/badge/-Email-0d1117?style=for-the-badge&logo=gmail&logoColor=ea4335&labelColor=0d1117&color=3b2a73" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/ikram-dahhan-a7240a2b3/"><b>LinkedIn</b></a> &nbsp;♡&nbsp;
+<a href="mailto:ikram.dahhan7@gmail.com"><b>Email</b></a> &nbsp;♡&nbsp;
+<a href="https://github.com/IkramDnDev?tab=repositories"><b>Repositories</b></a>
 
 </div>
 
-<br/>
+<p align="center"><img src="./assets/divider.svg" width="70%" alt=""/></p>
+
+## 🌸 About me
+
+I'm Ikram, a software engineering student at **1337 School** (42 Network) in Morocco.
+I like understanding how things work under the hood, from writing an IRC server in C++ to building full-stack web
+applications, and I enjoy turning ideas into clean, reliable software, preferably in a team.
+
+- 🎓 Learning by building: peer-reviewed projects at 1337, from C and C++ fundamentals to web and infrastructure
+- 🛡️ Recently: **DefendSOC**, a team security dashboard, and an **IRC server** in C++98
+- 💼 Built an **events platform for 1337 School** during an internship
+- 🌱 Interested in backend engineering, web development and security tooling
+
+<p align="center"><img src="./assets/divider.svg" width="70%" alt=""/></p>
+
+## 🛠️ Skills
+
+<p align="center"><img src="./assets/skills.svg" width="860" alt="Languages: C, C++, TypeScript, JavaScript, Python, SQL, Bash. Frontend: React, HTML5, CSS3, Tailwind CSS, Bootstrap. Backend: Node.js, Express, NestJS, Prisma, REST APIs. Databases: MySQL, PostgreSQL. Tools: Git and GitHub, Docker, Nginx, Linux, Make."/></p>
+
+<p align="center"><img src="./assets/divider.svg" width="70%" alt=""/></p>
+
+## 🚀 Featured projects
+
+| Project | What it is | Stack |
+| :-- | :-- | :-- |
+| [**DefendSOC**](https://github.com/IkramDnDev/DefendSOC) | A centralized security dashboard that gathers firewall and IDS data into a single view for analysts. Team of 5. **My part:** workspaces, invitations and members (backend and frontend), role-based access and rate limiting. | TypeScript, NestJS, React, Prisma, PostgreSQL |
+| [**IRC_TEAM**](https://github.com/IkramDnDev/IRC_TEAM) | An IRC server written from scratch in C++98 (`ft_irc`). Team of 3. **My part:** the `JOIN`, `INVITE`, `KICK`, `PART` and `QUIT` commands and channel handling. | C++98, sockets |
+| [**EventMangement**](https://github.com/IkramDnDev/EventMangement) | An event management platform for 1337 School, built during an internship: shared calendar, event creation and participation, and an admin back-office with users, events and a dashboard. | React, Node.js, Express, MySQL |
+
+<p align="center"><img src="./assets/divider.svg" width="70%" alt=""/></p>
+
+## 🎓 The 1337 journey
+
+Projects from the 42 curriculum that I have worked on:
+
+- **C:** Libft, get_next_line, ft_printf, Pipex, push_swap, so_long, Minishell, Philosophers, cub3D
+- **C++:** modules 00 to 09 (classes, inheritance, templates, the STL), ft_irc
+- **Systems and infrastructure:** Inception (Docker, Nginx, MariaDB, WordPress)
+
+<p align="center"><img src="./assets/divider.svg" width="70%" alt=""/></p>
+
+## 📫 Let's connect
+
+I'm always happy to talk about projects, code or opportunities.
 
 <p align="center">
-  <img src="./assets/about.svg" width="49%" alt="About me"/>
-  <img src="./assets/tech.svg" width="49%" alt="Tech stack"/>
+  <a href="https://www.linkedin.com/in/ikram-dahhan-a7240a2b3/"><b>LinkedIn</b></a> &nbsp;♡&nbsp;
+  <a href="mailto:ikram.dahhan7@gmail.com"><b>ikram.dahhan7@gmail.com</b></a> &nbsp;♡&nbsp;
+  <a href="https://github.com/IkramDnDev"><b>@IkramDnDev</b></a>
 </p>
-
-<p align="center"><img src="./assets/title-stats.svg" width="100%" alt="GitHub Stats"/></p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=IkramDnDev&show_icons=true&rank_icon=github&include_all_commits=true&count_private=true&bg_color=0f1320&border_color=3b2a73&title_color=c084fc&icon_color=ff4fd8&text_color=c9c5ea&border_radius=22" width="49%" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IkramDnDev&layout=compact&langs_count=8&bg_color=0f1320&border_color=3b2a73&title_color=c084fc&text_color=c9c5ea&border_radius=22" width="49%" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=IkramDnDev&background=0f1320&border=3b2a73&ring=a855f7&fire=ff4fd8&currStreakLabel=c084fc&sideLabels=c9c5ea&currStreakNum=ffffff&sideNums=ffffff&dates=8e8bb5&stroke=3b2a73&border_radius=22" width="60%" alt="streak"/>
-</p>
-
-<p align="center"><img src="./assets/title-snake.svg" width="100%" alt="Contributions"/></p>
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IkramDnDev/IkramDnDev/output/github-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/IkramDnDev/IkramDnDev/output/github-snake.svg"/>
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/IkramDnDev/IkramDnDev/output/github-snake-dark.svg"/>
+  <img alt="Contribution graph, animated" src="https://raw.githubusercontent.com/IkramDnDev/IkramDnDev/output/github-snake.svg" width="100%"/>
 </picture>
 
-</div>
-
-<p align="center"><img src="./assets/title-connect.svg" width="100%" alt="Let's connect"/></p>
-
-<p align="center"><img src="./assets/connect.svg" width="100%" alt="Let's build something together"/></p>
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/ikram-dahhan-a7240a2b3/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:your.ikram.dahhan7@google.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=C084FC&center=true&vCenter=true&width=460&lines=Learn.+Build.+Grow.+Repeat." alt="Learn. Build. Grow. Repeat."/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:7b2ff7,100:ff4fd8&height=120&section=footer" width="100%" alt="footer"/>
+<sub>Thanks for stopping by ♡</sub>
 
 </div>
