@@ -1,37 +1,35 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Ikram Dahhan, software engineering student at 1337 School" width="100%"/>
-
-<br/>
-
-<a href="https://www.linkedin.com/in/ikram-dahhan-a7240a2b3/"><b>LinkedIn</b></a> &nbsp;♡&nbsp;
-<a href="mailto:ikram.dahhan7@gmail.com"><b>Email</b></a> &nbsp;♡&nbsp;
-<a href="https://github.com/IkramDnDev?tab=repositories"><b>Repositories</b></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg"/>
+  <img src="./assets/banner-light.svg" alt="Ikram Dahhan, software engineering student at 1337 School" width="100%"/>
+</picture>
 
 </div>
 
-<p align="center"><img src="./assets/divider.svg" width="70%" alt=""/></p>
-
-## 🌸 About me
+<h2><img src="./assets/sec-about.svg" width="30" align="center" alt=""/>&nbsp; About me</h2>
 
 I'm Ikram, a software engineering student at **1337 School** (42 Network) in Morocco.
 I like understanding how things work under the hood, from writing an IRC server in C++ to building full-stack web
 applications, and I enjoy turning ideas into clean, reliable software, preferably in a team.
 
-- 🎓 Learning by building: peer-reviewed projects at 1337, from C and C++ fundamentals to web and infrastructure
-- 🛡️ Recently: **DefendSOC**, a team security dashboard, and an **IRC server** in C++98
-- 💼 Built an **events platform for 1337 School** during an internship
-- 🌱 Interested in backend engineering, web development and security tooling
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/facts-dark.svg"/>
+  <img src="./assets/facts-light.svg" width="100%" alt="Studying at 1337 School. Focus: web, backend, security. Recently: DefendSOC and ft_irc. Internship: events platform."/>
+</picture>
+</p>
 
-<p align="center"><img src="./assets/divider.svg" width="70%" alt=""/></p>
+<h2><img src="./assets/sec-tools.svg" width="30" align="center" alt=""/>&nbsp; Languages &amp; Tools</h2>
 
-## 🛠️ Skills
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"/>
+  <img src="./assets/stack-light.svg" width="100%" alt="C, C++, TypeScript, JavaScript, Python, Bash, HTML5, CSS3, React, Tailwind, Bootstrap, Vite, Node.js, Express, NestJS, Prisma, PostgreSQL, MySQL, Docker, Nginx, Linux, Git, GitHub"/>
+</picture>
+</p>
 
-<p align="center"><img src="./assets/skills.svg" width="860" alt="Languages: C, C++, TypeScript, JavaScript, Python, SQL, Bash. Frontend: React, HTML5, CSS3, Tailwind CSS, Bootstrap. Backend: Node.js, Express, NestJS, Prisma, REST APIs. Databases: MySQL, PostgreSQL. Tools: Git and GitHub, Docker, Nginx, Linux, Make."/></p>
-
-<p align="center"><img src="./assets/divider.svg" width="70%" alt=""/></p>
-
-## 🚀 Featured projects
+<h2><img src="./assets/sec-projects.svg" width="30" align="center" alt=""/>&nbsp; Featured projects</h2>
 
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
@@ -39,9 +37,7 @@ applications, and I enjoy turning ideas into clean, reliable software, preferabl
 | [**IRC_TEAM**](https://github.com/IkramDnDev/IRC_TEAM) | An IRC server written from scratch in C++98 (`ft_irc`). Team of 3. **My part:** the `JOIN`, `INVITE`, `KICK`, `PART` and `QUIT` commands and channel handling. | C++98, sockets |
 | [**EventMangement**](https://github.com/IkramDnDev/EventMangement) | An event management platform for 1337 School, built during an internship: shared calendar, event creation and participation, and an admin back-office with users, events and a dashboard. | React, Node.js, Express, MySQL |
 
-<p align="center"><img src="./assets/divider.svg" width="70%" alt=""/></p>
-
-## 🎓 The 1337 journey
+<h2><img src="./assets/sec-journey.svg" width="30" align="center" alt=""/>&nbsp; The 1337 journey</h2>
 
 Projects from the 42 curriculum that I have worked on:
 
@@ -49,16 +45,14 @@ Projects from the 42 curriculum that I have worked on:
 - **C++:** modules 00 to 09 (classes, inheritance, templates, the STL), ft_irc
 - **Systems and infrastructure:** Inception (Docker, Nginx, MariaDB, WordPress)
 
-<p align="center"><img src="./assets/divider.svg" width="70%" alt=""/></p>
-
-## 📫 Let's connect
+<h2><img src="./assets/sec-connect.svg" width="30" align="center" alt=""/>&nbsp; Let's connect</h2>
 
 I'm always happy to talk about projects, code or opportunities.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ikram-dahhan-a7240a2b3/"><b>LinkedIn</b></a> &nbsp;♡&nbsp;
-  <a href="mailto:ikram.dahhan7@gmail.com"><b>ikram.dahhan7@gmail.com</b></a> &nbsp;♡&nbsp;
-  <a href="https://github.com/IkramDnDev"><b>@IkramDnDev</b></a>
+  <a href="https://www.linkedin.com/in/ikram-dahhan-a7240a2b3/"><img src="./assets/connect-linkedin.svg" width="290" alt="LinkedIn"/></a>
+  <a href="mailto:ikram.dahhan7@gmail.com"><img src="./assets/connect-email.svg" width="290" alt="Email"/></a>
+  <a href="https://github.com/IkramDnDev"><img src="./assets/connect-github.svg" width="290" alt="GitHub"/></a>
 </p>
 
 <div align="center">
@@ -68,7 +62,5 @@ I'm always happy to talk about projects, code or opportunities.
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/IkramDnDev/IkramDnDev/output/github-snake.svg"/>
   <img alt="Contribution graph, animated" src="https://raw.githubusercontent.com/IkramDnDev/IkramDnDev/output/github-snake.svg" width="100%"/>
 </picture>
-
-<sub>Thanks for stopping by ♡</sub>
 
 </div>
