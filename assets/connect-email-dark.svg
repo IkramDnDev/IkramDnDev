@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 76" width="330" height="76" role="img" aria-label="Email: ikram.dahhan7@gmail.com">
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.07"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.02"/></linearGradient></defs>
-<rect x="1" y="1" width="328" height="74" rx="37" fill="url(#g)" stroke="#FF7EB6" stroke-width="1" stroke-opacity=".85"/>
-<g transform="translate(26 21)"><g fill="none" stroke="#EA4335" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="scale(1.4166666666666667)"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></g></g>
+<rect x="1" y="1" width="328" height="74" rx="37" fill="url(#g)" stroke="#FF7EB6" stroke-width="1.4" stroke-opacity="1"/>
+<g transform="translate(26 21)"><g transform="scale(1.4166666666666667)"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="#EA4335"/></g></g>
 <text x="76" y="33" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">Email</text>
 <text x="76" y="55" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#e6edf3">ikram.dahhan7@gmail.com</text>
 </svg>
