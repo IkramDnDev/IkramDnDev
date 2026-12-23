@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 52" width="176" height="52" role="img" aria-label="Email">
-<rect x="1.5" y="1.5" width="173" height="49" rx="24.5" fill="none" stroke="#FF7EB6" stroke-width="1.5" stroke-opacity=".75"/>
-<g transform="translate(24 15)"><g transform="translate(0 0)"><g fill="none" stroke="#EA4335" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="scale(0.9166666666666666)"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></g></g></g>
-<text x="58" y="31.5" font-family='"Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif' font-size="15" font-weight="600" fill="#FFD9EA">Email</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 64" width="300" height="64" role="img" aria-label="Email: ikram.dahhan7@gmail.com">
+<rect x="1.5" y="1.5" width="297" height="61" rx="18" fill="none" stroke="#FF7EB6" stroke-width="1.5" stroke-opacity=".8"/>
+<g transform="translate(20 19)"><g fill="none" stroke="#EA4335" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="scale(1.0833333333333333)"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></g></g>
+<text x="62" y="28" font-family='"Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif' font-size="15" font-weight="700" fill="#FFD9EA">Email</text>
+<text x="62" y="47" font-family='"Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif' font-size="13" fill="#C9A9BB">ikram.dahhan7@gmail.com</text>
 </svg>

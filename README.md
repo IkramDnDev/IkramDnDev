@@ -9,19 +9,15 @@
 
 <h2><img src="./assets/sec-about.svg" width="26" align="center" alt=""/>&nbsp; About me</h2>
 
-I'm Ikram, a software engineering student at **1337 School** (42 Network) in Morocco.
-I like understanding how things work under the hood, from writing an IRC server in C++ to building full-stack web
-applications, and I enjoy turning ideas into clean, reliable software, preferably in a team.
+I'm a software engineering student at **1337 School** (42 Network), passionate about software development.
+I enjoy building web applications with **React** and **Node.js**, and I like working close to the machine in **C and C++**.
+I love creating new things, exploring new technologies and improving my skills a little more with every project.
 
-```ts
-const ikram = {
-  school:    "1337 School (42 Network)",
-  focus:     ["web", "backend", "security tooling"],
-  recently:  ["DefendSOC", "ft_irc"],
-  internship: "events platform for 1337 School",
-  learning:  "by building, one project at a time",
-};
-```
+- **Education:** Bachelor's degree in Computer Systems and Artificial Intelligence, and a University Diploma of Technology (DUT) in Computer Engineering
+- **Now:** student at 1337 School, where I learn through peer-reviewed projects in C, C++, web and infrastructure
+- **Team projects:** DefendSOC, a security dashboard (team of 5), and an IRC server in C++98 (team of 3)
+- **Internship:** built an events platform for 1337 School
+- **Open to** a new internship or job opportunity
 
 <h2><img src="./assets/sec-tools.svg" width="26" align="center" alt=""/>&nbsp; Languages &amp; Tools</h2>
 
@@ -40,22 +36,14 @@ const ikram = {
 | [**IRC_TEAM**](https://github.com/IkramDnDev/IRC_TEAM) | An IRC server written from scratch in C++98 (`ft_irc`). Team of 3. **My part:** the `JOIN`, `INVITE`, `KICK`, `PART` and `QUIT` commands and channel handling. | C++98, sockets |
 | [**EventManagement**](https://github.com/IkramDnDev/EventManagement) | An event management platform for 1337 School, built during an internship: shared calendar, event creation and participation, and an admin back-office with users, events and a dashboard. | React, Node.js, Express, MySQL |
 
-<h2><img src="./assets/sec-journey.svg" width="26" align="center" alt=""/>&nbsp; The 1337 journey</h2>
-
-Projects from the 42 curriculum that I have worked on:
-
-- **C:** Libft, get_next_line, ft_printf, Pipex, push_swap, so_long, Minishell, Philosophers, cub3D
-- **C++:** modules 00 to 09 (classes, inheritance, templates, the STL), ft_irc
-- **Systems and infrastructure:** Inception (Docker, Nginx, MariaDB, WordPress)
-
 <h2><img src="./assets/sec-connect.svg" width="26" align="center" alt=""/>&nbsp; Let's connect</h2>
 
 I'm always happy to talk about projects, code or opportunities.
 
 <p>
-  <a href="https://www.linkedin.com/in/ikram-dahhan-a7240a2b3/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-linkedin-dark.svg"/><img src="./assets/connect-linkedin-light.svg" height="46" alt="LinkedIn"/></picture></a>
-  <a href="mailto:ikram.dahhan7@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-email-dark.svg"/><img src="./assets/connect-email-light.svg" height="46" alt="Email"/></picture></a>
-  <a href="https://github.com/IkramDnDev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-github-dark.svg"/><img src="./assets/connect-github-light.svg" height="46" alt="GitHub"/></picture></a>
+  <a href="https://www.linkedin.com/in/ikram-dahhan-a7240a2b3/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-linkedin-dark.svg"/><img src="./assets/connect-linkedin-light.svg" width="280" alt="LinkedIn"/></picture></a>
+  <a href="mailto:ikram.dahhan7@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-email-dark.svg"/><img src="./assets/connect-email-light.svg" width="280" alt="Email"/></picture></a>
+  <a href="https://github.com/IkramDnDev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-github-dark.svg"/><img src="./assets/connect-github-light.svg" width="280" alt="GitHub"/></picture></a>
 </p>
 
 <div align="center">
