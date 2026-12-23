@@ -41,9 +41,7 @@ I love creating new things, exploring new technologies and improving my skills a
 I'm always happy to talk about projects, code or opportunities.
 
 <p>
-  <a href="https://www.linkedin.com/in/ikram-dahhan-a7240a2b3/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-linkedin-dark.svg"/><img src="./assets/connect-linkedin-light.svg" width="280" alt="LinkedIn"/></picture></a>
-  <a href="mailto:ikram.dahhan7@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-email-dark.svg"/><img src="./assets/connect-email-light.svg" width="280" alt="Email"/></picture></a>
-  <a href="https://github.com/IkramDnDev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-github-dark.svg"/><img src="./assets/connect-github-light.svg" width="280" alt="GitHub"/></picture></a>
+  <a href="https://www.linkedin.com/in/ikram-dahhan-a7240a2b3/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-linkedin-dark.svg"/><img src="./assets/connect-linkedin-light.svg" width="256" alt="LinkedIn"/></picture></a>&nbsp;<a href="mailto:ikram.dahhan7@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-email-dark.svg"/><img src="./assets/connect-email-light.svg" width="256" alt="Email"/></picture></a>&nbsp;<a href="https://github.com/IkramDnDev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-github-dark.svg"/><img src="./assets/connect-github-light.svg" width="256" alt="GitHub"/></picture></a>
 </p>
 
 <div align="center">
