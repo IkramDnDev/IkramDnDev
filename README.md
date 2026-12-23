@@ -35,7 +35,7 @@ applications, and I enjoy turning ideas into clean, reliable software, preferabl
 | :-- | :-- | :-- |
 | [**DefendSOC**](https://github.com/IkramDnDev/DefendSOC) | A centralized security dashboard that gathers firewall and IDS data into a single view for analysts. Team of 5. **My part:** workspaces, invitations and members (backend and frontend), role-based access and rate limiting. | TypeScript, NestJS, React, Prisma, PostgreSQL |
 | [**IRC_TEAM**](https://github.com/IkramDnDev/IRC_TEAM) | An IRC server written from scratch in C++98 (`ft_irc`). Team of 3. **My part:** the `JOIN`, `INVITE`, `KICK`, `PART` and `QUIT` commands and channel handling. | C++98, sockets |
-| [**EventMangement**](https://github.com/IkramDnDev/EventMangement) | An event management platform for 1337 School, built during an internship: shared calendar, event creation and participation, and an admin back-office with users, events and a dashboard. | React, Node.js, Express, MySQL |
+| [**EventManagement**](https://github.com/IkramDnDev/EventManagement) | An event management platform for 1337 School, built during an internship: shared calendar, event creation and participation, and an admin back-office with users, events and a dashboard. | React, Node.js, Express, MySQL |
 
 <h2><img src="./assets/sec-journey.svg" width="30" align="center" alt=""/>&nbsp; The 1337 journey</h2>
 
