@@ -15,7 +15,7 @@ I love creating new things, exploring new technologies and improving my skills a
 
 - **Education:** Bachelor's degree in Computer Systems and Artificial Intelligence, and a University Diploma of Technology (DUT) in Computer Engineering
 - **Now:** student at 1337 School, where I learn through peer-reviewed projects in C, C++, web and infrastructure
-- **Team projects:** DefendSOC, a security dashboard (team of 5), and an IRC server in C++98 (team of 3)
+- **Team projects:** DefendSOC, a security dashboard (team of 5), an IRC server in C++98 (team of 3), cub3D and Minishell
 - **Open to** a new internship or job opportunity
 
 <h2><img src="./assets/sec-tools.svg" width="26" align="center" alt=""/>&nbsp; Languages &amp; Tools</h2>
@@ -39,8 +39,8 @@ I love creating new things, exploring new technologies and improving my skills a
 
 I'm always happy to talk about projects, code or opportunities.
 
-<p>
-  <a href="https://www.linkedin.com/in/ikram-dahhan-a7240a2b3/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-linkedin-dark.svg"/><img src="./assets/connect-linkedin-light.svg" width="256" alt="LinkedIn"/></picture></a>&nbsp;<a href="mailto:ikram.dahhan7@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-email-dark.svg"/><img src="./assets/connect-email-light.svg" width="256" alt="Email"/></picture></a>&nbsp;<a href="https://github.com/IkramDnDev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-github-dark.svg"/><img src="./assets/connect-github-light.svg" width="256" alt="GitHub"/></picture></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/ikram-dahhan-a7240a2b3/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-linkedin-dark.svg"/><img src="./assets/connect-linkedin-light.svg" width="250" alt="LinkedIn"/></picture></a>&nbsp;<a href="mailto:ikram.dahhan7@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-email-dark.svg"/><img src="./assets/connect-email-light.svg" width="250" alt="Email"/></picture></a>&nbsp;<a href="https://github.com/IkramDnDev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-github-dark.svg"/><img src="./assets/connect-github-light.svg" width="250" alt="GitHub"/></picture></a>
 </p>
 
 <div align="center">
