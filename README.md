@@ -16,7 +16,6 @@ I love creating new things, exploring new technologies and improving my skills a
 - **Education:** Bachelor's degree in Computer Systems and Artificial Intelligence, and a University Diploma of Technology (DUT) in Computer Engineering
 - **Now:** student at 1337 School, where I learn through peer-reviewed projects in C, C++, web and infrastructure
 - **Team projects:** DefendSOC, a security dashboard (team of 5), and an IRC server in C++98 (team of 3)
-- **Internship:** built an events platform for 1337 School
 - **Open to** a new internship or job opportunity
 
 <h2><img src="./assets/sec-tools.svg" width="26" align="center" alt=""/>&nbsp; Languages &amp; Tools</h2>
