@@ -34,7 +34,7 @@ I love creating new things, exploring new technologies and improving my skills a
 | [**DefendSOC**](https://github.com/IkramDnDev/DefendSOC) | A centralized security dashboard that gathers firewall and IDS data into a single view for analysts. Team of 5. **My part:** workspaces, invitations and members (backend and frontend), role-based access and rate limiting. | TypeScript, NestJS, React, Prisma, PostgreSQL |
 | [**IRC_TEAM**](https://github.com/IkramDnDev/IRC_TEAM) | An IRC server written from scratch in C++98 (`ft_irc`). Team of 3. **My part:** the `JOIN`, `INVITE`, `KICK`, `PART` and `QUIT` commands and channel handling. | C++98, sockets |
 | [**EventManagement**](https://github.com/IkramDnDev/EventManagement) | An event management platform for 1337 School, built during an internship: shared calendar, event creation and participation, and an admin back-office with users, events and a dashboard. | React, Node.js, Express, MySQL |
-| [**Inception**](https://github.com/IkramDnDev/Inception) | A small, secure web infrastructure built with Docker Compose for the 1337 curriculum: NGINX with TLS, WordPress and MariaDB, each in its own container with private networking, volumes and secrets. Solo project. | Docker, NGINX, WordPress, MariaDB |
+| [**Inception**](https://github.com/IkramDnDev/Inception) | A small, secure web infrastructure built with Docker Compose for the 1337 curriculum: NGINX with TLS, WordPress and MariaDB, each in its own container with private networking, volumes and secrets. | Docker, NGINX, WordPress, MariaDB |
 
 <h2><img src="./assets/sec-connect.svg" width="26" align="center" alt=""/>&nbsp; Let's connect</h2>
 
